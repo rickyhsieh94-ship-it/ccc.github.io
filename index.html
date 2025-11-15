@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人履歷</title>
+</head>
+<style>
+    *{
+        background-color: #e1c9c0;
+    }
+    header p{
+        color: #8e7f7f;
+        text-align: center;
+        background-color: #e5d6cd;
+        font-size: 48px;
+        font-weight: bolder;
+    }
+
+    nav{
+        display: flex;
+        padding-left: 750px;
+        gap: 80px;
+        font-size: 20px;
+    } 
+    
+    nav a{
+        color: #8e7f7f;
+    }
+
+    nav a:hover{
+        color: #e5d6cd;
+    }
+
+    .s{
+        float: left;
+        margin: 20px 200px;
+        width: 350px; 
+        height: 500px; 
+        border-radius:10px;
+    }
+
+    .j{
+        font-size: 40px;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    .k{
+        line-height: 60px;
+        font-size: 22px;
+        padding-left: 450px;
+    }
+    .u, .r, .l, .o{ 
+        width: 30px;
+        height: 30px;
+        margin: 6px;
+    }
+    
+.contact-icons {
+    text-align: center; 
+    padding-bottom: 20px;
+}
+
+.skill-item {
+    margin-bottom: 20px;
+    clear: both; 
+    padding-left: 200px; 
+    padding-right: 200px; 
+}
+
+.label {
+    display: block; 
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.progress-bar-container {
+    height: 15px;
+    width: 100%; 
+    background-color: #e5d6cd; 
+    border-radius: 8px; 
+    overflow: hidden; 
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #a9bdc5; 
+    border-radius: 8px;
+    transition: width 0.8s ease-in-out; 
+}
+
+.progress-bar.Python {
+    width: 80%; 
+}
+
+.progress-bar.Java {
+    width: 60%; 
+}
+
+.progress-bar.Html { 
+    width: 40%; 
+}
+
+.three-cards {
+    display: flex;
+    justify-content: center; 
+    gap: 40px; 
+    padding: 20px 200px; 
+    clear: both; 
+}
+
+.card {
+    flex: 1; 
+    max-width: 300px; 
+    text-align: center;
+}
+
+.card img {
+    width: 100%; 
+    height: 300px; 
+    object-fit: cover; 
+    display: block;
+    margin-bottom: 10px;
+    border-radius: 6px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease-in-out; 
+}
+
+.card img:hover {
+    transform: scale(1.05); 
+    z-index: 10; 
+    cursor: pointer; 
+}
+
+
+.card h4 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-size: 18px;
+    color: #8e7f7f;
+}
+
+.card .description {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #5d4b4b;
+    text-align: justify; 
+    padding: 0 10px;
+}
+</style>
+<body>
+    <header>
+        <p>個人網站</p>
+    </header>
+
+    <nav>
+        <a href="">基本資料</a>
+        <a href="">專業技能</a>
+        <a href="">個人經歷</a>
+        <a href="">聯絡資訊</a>
+    </nav>
+
+    <main>
+       <section>
+        <img class="s" src="img/1.jpg" alt="大頭照">
+       </section> 
+    
+       <section> <p class="j">基本資料</p>
+         <p class="k">
+             姓名：蔡欣妤<br>
+             個性：活潑、溫柔<br>
+             興趣：聽音樂、看運動比賽<br> 
+             學歷：中原大學<br>
+             科系：資訊管理系<br>
+             戶籍：新北市<br>
+             電話：0908239739<br>
+         </p>
+       </section>
+
+       <section>
+            <p class="j">專業技能</p>
+            
+            <div class="skill-item">
+                <span class="label">Python(80%)</span>
+                <div class="progress-bar-container">
+                    <div class="progress-bar Python"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <span class="label">Java (60%)</span>
+                <div class="progress-bar-container">
+                    <div class="progress-bar Java"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <span class="label">HTML (40%)</span> 
+                <div class="progress-bar-container">
+                    <div class="progress-bar Html"></div> 
+                </div>
+            </div>
+       </section>
+     
+       <section> 
+            <p class="j">個人經歷</p>
+            <div class="three-cards">
+                
+                <div class="card">
+                    <img src="img/IMG_6660..jpg" alt="打工經驗照片">
+                    <h4>打工經驗</h4>
+                    <p class="description">
+                        這段打工經驗讓我學習到面對不同顧客時的溝通技巧與應變能力，並熟悉了快速結帳與庫存管理的流程。同時，培養了高度的責任感與團隊合作精神，確保店鋪運作順暢，提供最佳服務。
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="img/IMG_3890 2.JPG" alt="系上活動照片">
+                    <h4>系上活動 - 宿營籌辦</h4>
+                    <p class="description">
+                        在系上擔任宿營活動組員，負責規劃遊戲環節和場地布置。這次經驗提升了我的專案管理能力和跨部門協調技巧，確保活動流程順暢、安全，並成功帶領新生融入團隊，創造美好回憶。
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="img/IMG_5253.jpg" alt="服務學習照片">
+                    <h4>服務學習 - 淨灘活動</h4>
+                    <p class="description">
+                        參與淨灘服務學習，讓我體認到環境保護的重要性，並實踐公民責任。活動中，我負責物資清點與垃圾分類指導，這提升了我的組織能力，也讓我學習到如何帶領群眾有效率地完成目標。
+                    </p>
+                </div>
+            </div>
+       </section>    
+       
+       <section>
+        <p class="j">聯絡資訊</p>
+        <div class="contact-icons"> 
+            <a href="https://www.instagram.com/sinyu_06?igsh=empzaHNwaGc5cDBi&utm_source=qr"><img class="u" src="img/ig.png" alt="ig"></a>
+            <a href="https://www.facebook.com"><img class="r" src="img/fb.png" alt="fb"></a> 
+            <a href="https://line.me/ti/p/0mBYbKFl5Q"><img class="l" src="img/line.png" alt="line"></a>
+            <a href="https://mail.google.com/mail/u/0/#inbox"><img class="o" src="img/e-mail.png" alt="e-mail">
+        </div>
+       </section>
+    </main>
+
+</body>
+</html>
